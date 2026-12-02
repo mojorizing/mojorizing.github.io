@@ -1,0 +1,8 @@
+ENGINEERING DIGEST V1 — INSTALLATION
+1. Extract the ZIP on Windows 11. Open index.html in Chrome for a local preview.
+2. Open https://github.com/mojorizing/mojorizing.github.io and sign in.
+3. Upload index.html, .nojekyll, css, js, and articles into the repository root (not inside an extra engineering-digest folder). INSTALL.txt is optional. Preserve existing README.md and LICENSE.
+4. Commit changes to main. Settings > Pages should deploy from main / (root).
+5. Check https://mojorizing.github.io/ after deployment completes.
+If the browser upload omits .nojekyll, use Add file > Create new file to create it separately.
+The repository list uses the public GitHub API and may be rate limited; a direct link remains available. No credentials are needed. Article text is starter content for review. No hardware commands are issued.
